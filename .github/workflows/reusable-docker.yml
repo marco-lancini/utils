@@ -57,7 +57,7 @@ jobs:
       # Authenticate to GHCR
       # ========================================================================
       - name: 🎫 Login to GitHub Container Registry
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         id: login
         with:
           registry: ghcr.io
